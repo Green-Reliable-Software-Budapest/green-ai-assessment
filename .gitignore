@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.sites-runtime/
+.openai/
+*.pem
+*.key
+*.p12
+__pycache__/

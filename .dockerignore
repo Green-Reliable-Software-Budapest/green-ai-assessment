@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+dist
+coverage
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+README.md
+docs

@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noEmit": false,
+    "rewriteRelativeImportExtensions": true,
+    "outDir": "dist/server",
+    "rootDir": "src"
+  },
+  "include": ["src/server/**/*.ts", "src/lib/green-ai-metrics.ts", "src/lib/green-grid-assessment.ts"],
+  "exclude": ["src/web", "src/components", "tests"]
+}

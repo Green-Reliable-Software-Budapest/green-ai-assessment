@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light;
+  --ink: #193b2b;
+  --border: #d7e4d4;
+  --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font: 16px/1.5 var(--sans);
+  color: var(--ink);
+  background: #f4f8f2;
+}
+*, *::before, *::after { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body { margin: 0; min-width: 320px }
+button, input, textarea { font: inherit }
+button { cursor: pointer }
+a { color: inherit }
+:focus-visible { outline: 3px solid #6b9b66; outline-offset: 3px }
+.app-header { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 18px max(24px, calc((100% - 1190px) / 2)); background: #fff; border-bottom: 1px solid var(--border) }
+.app-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 850; letter-spacing: -.03em }
+.app-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: #214f36; color: #fff; font-size: 24px }
+.app-brand small { display: block; font-size: 10px; font-weight: 650; letter-spacing: .12em; color: #659067 }
+.app-header nav { display: flex; align-items: center; gap: 20px }
+.app-header nav a { font-size: 13px; font-weight: 700; text-decoration: none; color: #416448 }
+.app-header nav a:hover { color: #193b2b; text-decoration: underline }
+.app-main { max-width: 1230px; padding: 40px 24px 60px; margin: auto }
+.app-footer { border-top: 1px solid #d5e3d2; background: #eaf3e7; color: #5a725e; padding: 24px max(24px, calc((100% - 1190px) / 2)); display: flex; justify-content: space-between; gap: 20px }
+.app-footer p { font-size: 12px; margin: 0; line-height: 1.65 }
+.app-footer a { text-decoration: underline }
+.page-heading { max-width: 870px; margin-bottom: 31px }
+.section-kicker, .micro { display: inline-block; font: 11px var(--mono); color: #528455; letter-spacing: .07em; text-transform: uppercase }
+.page-heading h1 { font-size: clamp(38px, 5vw, 58px); letter-spacing: -.066em; line-height: 1.08; margin: 13px 0 18px; color: #244a35 }
+.page-heading p { font-size: 17px; color: #637a65; line-height: 1.75; margin: 0 }
+.assessment-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 1130px; margin-bottom: 23px }
+.assessment-summary>div { display: flex; gap: 8px; align-items: flex-start; flex-direction: column; background: #e8f2e5; border: 1px solid #d8e7d0; border-radius: 12px; padding: 19px; color: #64846c }
+.assessment-summary strong { font-size: 15px; color: #31553a }
+.assessment-summary p { font-size: 13px; line-height: 1.6; color: #67866e; margin: 0 }
+.assessment-grid { display: grid; grid-template-columns: minmax(0,1.7fr) minmax(290px,1fr); gap: 19px; max-width: 1130px; align-items: start }
+.assessment-panel { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 26px; min-width: 0 }
+.assessment-panel h2 { font-size: 26px; letter-spacing: -.055em; margin: 8px 0 16px; display: flex; align-items: center; gap: 10px }
+.metric-explain,.evidence-panel>p { font-size: 14px; line-height: 1.7; color: #708573; margin: 0 0 22px }
+.metric-inputs { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 15px }
+.metric-field { display: block; min-width: 0 }
+.metric-field>span { display: block; font-size: 13px; font-weight: 800; margin-bottom: 8px }
+.metric-field>div { display: flex; border: 1px solid #dce5da; border-radius: 9px; align-items: center; overflow: hidden; background: #fbfdf9 }
+.metric-field input { background: transparent; border: 0; padding: 12px; min-width: 0; width: 100%; outline: 0; font-size: 16px; font-weight: 700; color: #25452f }
+.metric-field small { white-space: nowrap; padding: 0 10px; color: #78907e; font-size: 10px }
+.metric-field em { display: block; font-style: normal; font-size: 11px; color: #819788; line-height: 1.5; margin: 7px 0 0 }
+.metric-results { background: #1d3c2e; border-radius: 13px; padding: 19px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 13px; color: #edf8e9; margin-top: 23px }
+.metric-results>div { display: flex; flex-direction: column; gap: 10px; min-width: 0 }
+.metric-results span { font: 11px var(--mono); color: #bdd3b7 }
+.metric-results strong { font-size: 23px; letter-spacing: -.06em; line-height: 1.1; overflow-wrap: anywhere }
+.metric-results strong small { font-size: 11px; font-weight: 400; letter-spacing: 0; line-height: 1.4; display: block; color: #a8c3aa; margin-top: 5px }
+.metric-results .result-change strong { color: #dcf69c }
+.metric-results>p { font-size: 13px; line-height: 1.6; grid-column: 1/-1 }
+.metric-caveat { font-size: 12px; color: #6d806f; line-height: 1.7; margin: 17px 0 0 }
+.assessment-side { display: flex; flex-direction: column; gap: 15px }
+.evidence-panel h2 { font-size: 23px; margin: 13px 0 }
+.readiness-track { height: 8px; border-radius: 9px; background: #e5eee0; overflow: hidden; margin: 20px 0 }
+.readiness-track div { height: 100%; background: #9bcb77; transition: width .2s }
+.evidence-options { display: flex; flex-direction: column; gap: 12px }
+.evidence-options label { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: #607565; line-height: 1.5; cursor: pointer }
+.evidence-options input[type="checkbox"] { position: absolute; opacity: 0; width: 1px; height: 1px }
+.evidence-options input:focus-visible+.evidence-check { outline: 2px solid #347142; outline-offset: 2px }
+.evidence-check { display: flex; width: 19px; height: 19px; flex: 0 0 19px; background: #f9fcf7; border: 1px solid #cadaca; border-radius: 5px; color: #315c37; align-items: center; justify-content: center }
+.evidence-options input:checked+.evidence-check { background: #d6efc1; border-color: #accf99 }
+.method-link { display: flex; align-items: center; gap: 12px; color: #52794c; border: 1px solid #d2e4cc; background: #e9f4e5; padding: 18px; border-radius: 12px; text-decoration: none }
+.method-link>span { flex: 1 }
+.method-link strong { display: block; font-size: 13px; color: #3d6747; margin-bottom: 5px }
+.method-link small { font-size: 12px; color: #66866b; line-height: 1.5; display: block }
+.pilot-section { max-width: 1130px; background: white; border: 1px solid var(--border); border-radius: 16px; margin-top: 32px; padding: 30px }
+.pilot-header { display: flex; justify-content: space-between; gap: 20px }
+.pilot-header h2 { font-size: 29px; letter-spacing: -.055em; margin: 10px 0 }
+.pilot-header p { font-size: 14px; line-height: 1.7; color: #687f6e; max-width: 700px }
+.pilot-header>span { font: 11px var(--mono); line-height: 1.6; color: #6d9b6a; text-align: right }
+.pilot-form { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; max-width: 890px; margin-top: 20px }
+.pilot-form label { display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 800 }
+.pilot-form label.wide { grid-column: 1/-1 }
+.pilot-form input,.pilot-form textarea { border: 1px solid #dce6d8; border-radius: 9px; padding: 13px 14px; font: 14px var(--sans); color: var(--ink); background: #fbfdfb; outline-color: #a1c68b; resize: vertical }
+.primary-button { background: #245839; color: #fff; border: 0; padding: 13px 17px; border-radius: 9px; font-weight: 750 }
+.pilot-form .primary-button { display: flex; align-items: center; justify-content: center; gap: 10px; align-self: center }
+.pilot-feedback { align-self: center; justify-self: start; color: #497449; display: flex; gap: 6px; align-items: center; font-size: 13px; font-weight: 800 }
+@media (max-width: 980px) { .assessment-grid { grid-template-columns: 1fr } .assessment-side { display: grid; grid-template-columns: 1fr 1fr } }
+@media (max-width: 720px) {
+  .app-header { padding: 14px 20px; align-items: flex-start; flex-direction: column }
+  .app-header nav { gap: 16px; flex-wrap: wrap }
+  .app-main { padding: 28px 16px 40px }
+  .assessment-summary, .assessment-side { grid-template-columns: 1fr }
+  .metric-inputs { grid-template-columns: 1fr }
+  .metric-results { grid-template-columns: 1fr; gap: 17px }
+  .pilot-form { grid-template-columns: 1fr }
+  .pilot-header>span { display: none }
+  .app-footer { flex-direction: column; padding: 22px }
+}
